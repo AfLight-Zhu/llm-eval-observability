@@ -1,0 +1,31 @@
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# 工具缓存
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.swp
+
+# 生成的报告（示例运行产物，不入库）
+reports/
+*.html
