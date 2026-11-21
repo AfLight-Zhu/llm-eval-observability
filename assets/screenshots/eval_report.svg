@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <rect width="860" height="420" fill="#f8f9fc"/>
+  <rect x="0" y="0" width="860" height="56" fill="#2f2a5a"/>
+  <text x="24" y="36" fill="#ffffff" font-size="20" font-weight="bold">RAG 评测报告 · demo-faq-eval</text>
+  <text x="640" y="35" fill="#c9c4ff" font-size="12">示意图 Schematic · 示例数据</text>
+
+  <text x="24" y="92" fill="#374151" font-size="14">样本数：3　｜　指标均值（示例/demo 数据）</text>
+
+  <!-- bars -->
+  <g font-size="13" fill="#374151">
+    <text x="24" y="137">hit_rate</text>
+    <rect x="180" y="122" width="500" height="20" rx="4" fill="#e5e7eb"/>
+    <rect x="180" y="122" width="334" height="20" rx="4" fill="#4ade80"/>
+    <text x="690" y="137">0.667</text>
+
+    <text x="24" y="179">mrr</text>
+    <rect x="180" y="164" width="500" height="20" rx="4" fill="#e5e7eb"/>
+    <rect x="180" y="164" width="250" height="20" rx="4" fill="#facc15"/>
+    <text x="690" y="179">0.500</text>
+
+    <text x="24" y="221">faithfulness</text>
+    <rect x="180" y="206" width="500" height="20" rx="4" fill="#e5e7eb"/>
+    <rect x="180" y="206" width="307" height="20" rx="4" fill="#facc15"/>
+    <text x="690" y="221">0.613</text>
+
+    <text x="24" y="263">answer_relevance</text>
+    <rect x="180" y="248" width="500" height="20" rx="4" fill="#e5e7eb"/>
+    <rect x="180" y="248" width="74" height="20" rx="4" fill="#f87171"/>
+    <text x="690" y="263">0.147</text>
+  </g>
+
+  <line x1="24" y1="292" x2="836" y2="292" stroke="#d1d5db"/>
+  <text x="24" y="320" fill="#6b7280" font-size="12">逐样本明细（case_id / 指标 / 得分 / 计算细节）</text>
+  <g font-family="Consolas, monospace" font-size="12" fill="#4b5563">
+    <text x="24" y="348">q1  hit_rate  1.000  top-5 命中=['doc-1']</text>
+    <text x="24" y="370">q2  mrr       0.500  首个相关文档排名=2</text>
+    <text x="24" y="392">q3  faithfulness 0.500  答案 token 被上下文支持 3/6</text>
+  </g>
+</svg>
