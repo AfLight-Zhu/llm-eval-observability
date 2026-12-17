@@ -40,8 +40,13 @@ python examples/run_eval.py
 # 4. Trace 链路瓶颈诊断
 python examples/trace_diagnosis.py
 
-# 5. 运行测试（预期 27 passed）
+# 5. 运行测试（预期 39 passed）
 python -m pytest -q
+
+# 6. 可选：LLM-as-judge（DeepSeek 做忠实度裁判，对比规则裁判）
+export LLMEVAL_JUDGE_PROVIDER=openai LLMEVAL_JUDGE_BASE_URL=https://api.deepseek.com \
+  LLMEVAL_JUDGE_MODEL=deepseek-chat LLMEVAL_JUDGE_API_KEY=sk-你的密钥
+python examples/llm_judge.py
 ```
 
 用浏览器打开 `reports/report.html` 查看指标条形图。详细步骤见 [docs/QUICKSTART.md](docs/QUICKSTART.md)。
@@ -93,7 +98,7 @@ flowchart TD
 
 ```bash
 python -m pytest -q
-# 实测结果：27 passed in 0.5s
+# 实测结果：39 passed in 0.66s（含 LLM-as-judge 的 mock 测试）
 ```
 
 覆盖场景：

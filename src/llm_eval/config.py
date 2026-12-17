@@ -28,6 +28,9 @@ class Settings(BaseSettings):
     judge_provider: str = Field(default="rule", description="评判器：rule（离线）或 openai")
     judge_model: str = Field(default="rule-v1", description="评判模型名")
     judge_api_key: str = Field(default="", description="API Key，仅占位，禁止硬编码真实值")
+    judge_base_url: str = Field(
+        default="https://api.deepseek.com", description="OpenAI 兼容网关地址（judge_provider=openai 时生效）"
+    )
 
     # 评测参数
     hit_k: int = Field(default=5, ge=1, description="命中率/MRR 考察的 top-k 截断")
